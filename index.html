@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CloudSense — Cut Cloud Costs by 30% with AI</title>
+  <meta name="description"
+    content="CloudSense is the AI-powered cloud cost optimization platform. Detect waste, right-size resources, and take control of AWS, Azure, and GCP spending — in real time." />
+  <meta property="og:title" content="CloudSense — AI Cloud Cost Optimization" />
+  <meta property="og:description"
+    content="Reduce cloud spend by 30% with AI-driven insights, real-time alerts, and automated recommendations." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="CloudSense home">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#00D1FF" />
+              <stop offset="100%" stop-color="#6C63FF" />
+            </linearGradient>
+          </defs>
+          <path d="M11 26a7 7 0 1 1 1.6-13.8A9 9 0 0 1 30 16a6 6 0 0 1-1 11.9H11Z" fill="url(#lg)" />
+          <path d="M20 18v8m0 0-3-3m3 3 3-3" stroke="#fff" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" fill="none" />
+        </svg>
+        <span class="brand__name">CloudSense</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#problem">Problem</a>
+        <a href="#solution">Platform</a>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"
+              stroke-linecap="round" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+          </svg>
+        </button>
+        <a href="#cta" class="btn btn--ghost btn--sm">Sign in</a>
+        <a href="#cta" class="btn btn--primary btn--sm">Book Demo</a>
+        <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="orb orb--1"></div>
+        <div class="orb orb--2"></div>
+        <div class="orb orb--3"></div>
+        <div class="grid-mask"></div>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__copy" data-reveal>
+          <span class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            AI-powered FinOps for modern cloud teams
+          </span>
+          <h1 class="h-display">
+            Cut your cloud costs by
+            <span class="grad-text">30% with AI</span>
+          </h1>
+          <p class="lead">
+            CloudSense continuously monitors AWS, Azure, and GCP — detecting
+            waste, right-sizing resources, and turning complex billing into
+            clear, actionable savings.
+          </p>
+          <div class="hero__cta">
+            <a href="#cta" class="btn btn--primary btn--lg ripple">
+              Book Demo
+              <svg viewBox="0 0 24 24" class="btn-arrow" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              </svg>
+            </a>
+            <a href="#solution" class="btn btn--ghost btn--lg ripple">
+              <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="14" rx="2" fill="none" />
+                <path d="M3 9h18M8 21h8" stroke-linecap="round" />
+              </svg>
+              View Dashboard
+            </a>
+          </div>
+          <div class="trust">
+            <span class="trust__label">Trusted by engineering teams at</span>
+            <div class="trust__logos">
+              <span>NIMBUS</span><span>OCTANE</span><span>VERTIX</span><span>HELIX</span><span>FLUX&nbsp;9</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- floating mini-card stack as visual anchor -->
+        <div class="hero__visual" data-reveal data-reveal-delay="120">
+          <div class="float-card float-card--save">
+            <div class="float-card__icon save">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 19V5m-6 8 6 6 6-6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              </svg>
+            </div>
+            <div>
+              <div class="float-card__title">Saved this month</div>
+              <div class="float-card__value"><span data-count="14820" data-prefix="$">$0</span></div>
+            </div>
+          </div>
+          <div class="float-card float-card--alert">
+            <div class="float-card__icon alert">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 9v4m0 4h.01M10.3 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.7 3.86a2 2 0 0 0-3.4 0Z"
+                  fill="none" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <div class="float-card__title">Idle resource detected</div>
+              <div class="float-card__sub">EC2 · i-0a3f9b · 11d unused</div>
+            </div>
+          </div>
+          <div class="float-card float-card--ai">
+            <div class="float-card__icon ai">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"
+                  stroke-linecap="round" />
+                <circle cx="12" cy="12" r="4" fill="none" />
+              </svg>
+            </div>
+            <div>
+              <div class="float-card__title">AI recommendation</div>
+              <div class="float-card__sub">Right-size db-prod → save $89/mo</div>
+            </div>
+          </div>
+          <div class="hero__sparkle"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEM ============ -->
+    <section class="section section--problem" id="problem">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="kicker kicker--danger">The problem</span>
+          <h2 class="h-section">The hidden cost of cloud infrastructure</h2>
+          <p class="section__lead">
+            Cloud spend is growing 3× faster than revenue at most companies —
+            not because workloads demand it, but because waste compounds
+            quietly across accounts, regions, and services.
+          </p>
+        </header>
+
+        <div class="problem-grid">
+          <article class="pain" data-reveal>
+            <div class="pain__icon"><svg viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="12" rx="2" fill="none" />
+                <path d="M8 20h8M12 16v4" stroke-linecap="round" />
+              </svg></div>
+            <h3>Idle resources</h3>
+            <p>Forgotten VMs, unattached volumes, and zombie test environments quietly burn budget around the clock.</p>
+            <div class="pain__stat">~32% of compute sits idle</div>
+          </article>
+
+          <article class="pain" data-reveal data-reveal-delay="80">
+            <div class="pain__icon"><svg viewBox="0 0 24 24">
+                <path d="M3 12h4l3-8 4 16 3-8h4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+              </svg></div>
+            <h3>Over-provisioning</h3>
+            <p>Engineers oversize instances "just in case" — paying for headroom that's never used.</p>
+            <div class="pain__stat">2.4× average over-allocation</div>
+          </article>
+
+          <article class="pain" data-reveal data-reveal-delay="160">
+            <div class="pain__icon"><svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" fill="none" />
+                <path d="M12 7v5l3 2" stroke-linecap="round" />
+              </svg></div>
+            <h3>No real-time visibility</h3>
+            <p>Bills arrive 30 days late. By the time anyone notices the spike, the money is already gone.</p>
+            <div class="pain__stat">28-day average detection lag</div>
+          </article>
+
+          <article class="pain" data-reveal>
+            <div class="pain__icon"><svg viewBox="0 0 24 24">
+                <path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round" />
+              </svg></div>
+            <h3>Complex pricing models</h3>
+            <p>Reserved, spot, savings plans, egress, tiered storage — pricing matrices no human can reason about.</p>
+            <div class="pain__stat">600+ SKUs per provider</div>
+          </article>
+
+          <article class="pain" data-reveal data-reveal-delay="80">
+            <div class="pain__icon"><svg viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="2" fill="none" />
+                <path d="M3 9h18M9 3v18" stroke-linecap="round" />
+              </svg></div>
+            <h3>Manual optimization</h3>
+            <p>Spreadsheets, screenshots, and Slack threads. Optimization becomes a quarterly project, not a daily
+              habit.</p>
+            <div class="pain__stat">40+ engineer-hours per audit</div>
+          </article>
+
+          <article class="pain pain--impact" data-reveal data-reveal-delay="160">
+            <div class="pain__icon impact"><svg viewBox="0 0 24 24">
+                <path d="M3 17l6-6 4 4 8-9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M14 6h7v7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+              </svg></div>
+            <h3>The business impact</h3>
+            <p>Inflated COGS. Slower hiring. Missed forecasts. Engineering effort burned on the wrong problems.</p>
+            <div class="pain__stat">Up to 18% margin erosion</div>
+          </article>
+        </div>
+
+        <!-- mini wasted-spend visualization -->
+        <div class="waste-chart" data-reveal>
+          <div class="waste-chart__head">
+            <div>
+              <h4>Where the money actually goes</h4>
+              <p>Average waste distribution across 200+ audited accounts</p>
+            </div>
+            <div class="waste-chart__total">
+              <span class="waste-chart__total-label">Avg. wasted / mo</span>
+              <span class="waste-chart__total-value">$<span data-count="42600">0</span></span>
+            </div>
+          </div>
+          <div class="waste-chart__bars">
+            <div class="bar"><span class="bar__label">Idle compute</span>
+              <div class="bar__track">
+                <div class="bar__fill" data-bar="78"></div>
+              </div><span class="bar__pct">78%</span>
+            </div>
+            <div class="bar"><span class="bar__label">Oversized DBs</span>
+              <div class="bar__track">
+                <div class="bar__fill" data-bar="62"></div>
+              </div><span class="bar__pct">62%</span>
+            </div>
+            <div class="bar"><span class="bar__label">Orphan storage</span>
+              <div class="bar__track">
+                <div class="bar__fill" data-bar="47"></div>
+              </div><span class="bar__pct">47%</span>
+            </div>
+            <div class="bar"><span class="bar__label">Egress traffic</span>
+              <div class="bar__track">
+                <div class="bar__fill" data-bar="34"></div>
+              </div><span class="bar__pct">34%</span>
+            </div>
+            <div class="bar"><span class="bar__label">Untagged spend</span>
+              <div class="bar__track">
+                <div class="bar__fill" data-bar="28"></div>
+              </div><span class="bar__pct">28%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOLUTION / DASHBOARD ============ -->
+    <section class="section section--solution" id="solution">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="kicker">The platform</span>
+          <h2 class="h-section">A control plane for every dollar in your cloud</h2>
+          <p class="section__lead">
+            CloudSense connects in minutes, learns your workload patterns, and
+            surfaces savings your team can act on today — not next quarter.
+          </p>
+        </header>
+
+        <div class="dashboard" data-reveal id="dashboard">
+          <!-- browser chrome -->
+          <div class="dashboard__chrome">
+            <span class="dot dot--r"></span>
+            <span class="dot dot--y"></span>
+            <span class="dot dot--g"></span>
+            <div class="dashboard__url">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 1l3 6 6 .9-4.5 4.4 1 6.7L12 16l-5.5 3 1-6.7L3 7.9 9 7l3-6Z" fill="currentColor" />
+              </svg>
+              app.cloudsense.io / overview
+            </div>
+            <div class="dashboard__tabs" role="tablist">
+              <button class="tab is-active" data-provider="aws">AWS</button>
+              <button class="tab" data-provider="azure">Azure</button>
+              <button class="tab" data-provider="gcp">GCP</button>
+            </div>
+          </div>
+
+          <div class="dashboard__body">
+            <!-- KPI tiles -->
+            <div class="kpis">
+              <div class="kpi">
+                <div class="kpi__label">Monthly spend</div>
+                <div class="kpi__value">$<span data-count="184230">0</span></div>
+                <div class="kpi__delta down">▼ 12.4% vs last month</div>
+              </div>
+              <div class="kpi kpi--accent">
+                <div class="kpi__label">Projected savings</div>
+                <div class="kpi__value">$<span data-count="56120">0</span></div>
+                <div class="kpi__delta up">▲ AI-identified</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__label">Idle resources</div>
+                <div class="kpi__value"><span data-count="47">0</span></div>
+                <div class="kpi__delta warn">● 9 critical</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__label">Optimization score</div>
+                <div class="kpi__value"><span data-count="86">0</span><span class="kpi__suffix">/100</span></div>
+                <div class="kpi__delta up">▲ +14 this week</div>
+              </div>
+            </div>
+
+            <!-- charts row -->
+            <div class="charts">
+              <div class="card chart-card">
+                <div class="chart-card__head">
+                  <div>
+                    <h4>Cost trend</h4>
+                    <p>Last 30 days · all services</p>
+                  </div>
+                  <div class="legend">
+                    <span class="legend__item"><i style="background:#6C63FF"></i>Spend</span>
+                    <span class="legend__item"><i style="background:#00D1FF"></i>Forecast</span>
+                  </div>
+                </div>
+                <svg class="line-chart" viewBox="0 0 600 220" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="areaGrad" x1="0" x2="0" y1="0" y2="1">
+                      <stop offset="0%" stop-color="#6C63FF" stop-opacity=".35" />
+                      <stop offset="100%" stop-color="#6C63FF" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                  <g class="grid-lines">
+                    <line x1="0" y1="40" x2="600" y2="40" />
+                    <line x1="0" y1="90" x2="600" y2="90" />
+                    <line x1="0" y1="140" x2="600" y2="140" />
+                    <line x1="0" y1="190" x2="600" y2="190" />
+                  </g>
+                  <path id="areaPath" class="area"
+                    d="M0,170 L40,150 L80,160 L120,130 L160,140 L200,110 L240,120 L280,95 L320,105 L360,80 L400,90 L440,70 L480,85 L520,55 L560,65 L600,45 L600,220 L0,220 Z"
+                    fill="url(#areaGrad)" />
+                  <path id="linePath" class="line"
+                    d="M0,170 L40,150 L80,160 L120,130 L160,140 L200,110 L240,120 L280,95 L320,105 L360,80 L400,90 L440,70 L480,85 L520,55 L560,65 L600,45"
+                    fill="none" stroke="#6C63FF" stroke-width="2.5" />
+                  <path id="forecastPath" class="line forecast" d="M400,90 L440,70 L480,60 L520,45 L560,38 L600,28"
+                    fill="none" stroke="#00D1FF" stroke-width="2.5" stroke-dasharray="5 5" />
+                  <circle id="cursor" class="cursor" cx="600" cy="45" r="5" fill="#fff" stroke="#6C63FF"
+                    stroke-width="2.5" />
+                </svg>
+                <div class="chart-pill chart-pill--alert">
+                  <span class="pulse"></span> Idle resource detected
+                </div>
+                <div class="chart-pill chart-pill--save">
+                  <span class="pulse pulse--cyan"></span> Savings opportunity
+                </div>
+              </div>
+
+              <div class="card donut-card">
+                <div class="chart-card__head">
+                  <div>
+                    <h4>Spend by service</h4>
+                    <p>This month</p>
+                  </div>
+                </div>
+                <div class="donut-wrap">
+                  <svg class="donut" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle cx="60" cy="60" r="48" stroke="var(--track)" stroke-width="14" fill="none" />
+                    <!-- 4 segments, dasharray on circumference 301.6 -->
+                    <circle class="seg" cx="60" cy="60" r="48" stroke="#6C63FF" stroke-width="14" fill="none"
+                      stroke-dasharray="120 301.6" stroke-dashoffset="0" transform="rotate(-90 60 60)" />
+                    <circle class="seg" cx="60" cy="60" r="48" stroke="#00D1FF" stroke-width="14" fill="none"
+                      stroke-dasharray="78 301.6" stroke-dashoffset="-120" transform="rotate(-90 60 60)" />
+                    <circle class="seg" cx="60" cy="60" r="48" stroke="#7AE0B6" stroke-width="14" fill="none"
+                      stroke-dasharray="60 301.6" stroke-dashoffset="-198" transform="rotate(-90 60 60)" />
+                    <circle class="seg" cx="60" cy="60" r="48" stroke="#FFB45C" stroke-width="14" fill="none"
+                      stroke-dasharray="43.6 301.6" stroke-dashoffset="-258" transform="rotate(-90 60 60)" />
+                  </svg>
+                  <div class="donut__center">
+                    <span class="donut__value">$184k</span>
+                    <span class="donut__label">total</span>
+                  </div>
+                </div>
+                <ul class="donut-legend">
+                  <li><i style="background:#6C63FF"></i>EC2<span>40%</span></li>
+                  <li><i style="background:#00D1FF"></i>RDS<span>26%</span></li>
+                  <li><i style="background:#7AE0B6"></i>S3<span>20%</span></li>
+                  <li><i style="background:#FFB45C"></i>Lambda<span>14%</span></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- recommendations feed -->
+            <div class="card feed">
+              <div class="chart-card__head">
+                <div>
+                  <h4>AI recommendations</h4>
+                  <p>Live · ranked by projected savings</p>
+                </div>
+                <button class="btn btn--ghost btn--xs">Apply all</button>
+              </div>
+              <ul class="feed__list" id="feedList">
+                <!-- populated by JS -->
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section section--features" id="features">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="kicker">Capabilities</span>
+          <h2 class="h-section">Built for engineers who own the bill</h2>
+        </header>
+        <div class="features-grid">
+          <article class="feature" data-reveal>
+            <div class="feature__icon"><svg viewBox="0 0 24 24">
+                <path d="M12 2a4 4 0 0 1 4 4v2a6 6 0 0 1 0 12v0a6 6 0 0 1-12 0v0a4 4 0 0 1 0-8V6a4 4 0 0 1 4-4Z"
+                  fill="none" />
+                <circle cx="12" cy="13" r="2.5" fill="currentColor" />
+              </svg></div>
+            <h3>AI Insights Engine</h3>
+            <p>Pattern-aware models identify waste, anomalies, and right-sizing opportunities — with reasoning, not just
+              alerts.</p>
+          </article>
+          <article class="feature" data-reveal data-reveal-delay="80">
+            <div class="feature__icon"><svg viewBox="0 0 24 24">
+                <path d="M7 18a5 5 0 0 1-1-9.9A6 6 0 0 1 18 9a4 4 0 0 1 0 8" fill="none" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M12 14v6m-3-3 3 3 3-3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              </svg></div>
+            <h3>Multi-Cloud Support</h3>
+            <p>Unified view across AWS, Azure, and GCP. One dashboard, one taxonomy, one source of truth.</p>
+          </article>
+          <article class="feature" data-reveal data-reveal-delay="160">
+            <div class="feature__icon"><svg viewBox="0 0 24 24">
+                <path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0" fill="none"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg></div>
+            <h3>Real-Time Alerts</h3>
+            <p>Slack, Teams, PagerDuty. Catch budget blowouts the minute they start — not when the invoice arrives.</p>
+          </article>
+          <article class="feature" data-reveal data-reveal-delay="240">
+            <div class="feature__icon"><svg viewBox="0 0 24 24">
+                <path d="M3 3v18h18M7 15l4-4 3 3 6-7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+              </svg></div>
+            <h3>Cost Forecasting</h3>
+            <p>Forecast spend by service, team, or environment with 95% confidence — built for FinOps reviews.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section section--how" id="how">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="kicker">How it works</span>
+          <h2 class="h-section">From signup to savings in under 10 minutes</h2>
+        </header>
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <div class="step__num">01</div>
+            <h3>Connect your cloud</h3>
+            <p>Read-only IAM role for AWS, service principal for Azure, service account for GCP. No agents, no code
+              changes.</p>
+          </li>
+          <li class="step__arrow" aria-hidden="true" data-reveal>
+            <svg viewBox="0 0 100 24">
+              <path d="M2 12h94m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </li>
+          <li class="step" data-reveal data-reveal-delay="120">
+            <div class="step__num">02</div>
+            <h3>Analyze with AI</h3>
+            <p>CloudSense ingests usage, billing, and tagging data — then maps every dollar to a workload, owner, and
+              opportunity.</p>
+          </li>
+          <li class="step__arrow" aria-hidden="true" data-reveal>
+            <svg viewBox="0 0 100 24">
+              <path d="M2 12h94m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </li>
+          <li class="step" data-reveal data-reveal-delay="240">
+            <div class="step__num">03</div>
+            <h3>Optimize & save</h3>
+            <p>Approve recommendations in one click. CloudSense tracks realized savings and proves ROI to finance,
+              automatically.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ BENEFITS / STATS ============ -->
+    <section class="section section--stats">
+      <div class="container">
+        <div class="stats">
+          <div class="stat" data-reveal>
+            <div class="stat__value"><span data-count="30">0</span>%</div>
+            <div class="stat__label">Average cost reduction</div>
+          </div>
+          <div class="stat" data-reveal data-reveal-delay="80">
+            <div class="stat__value"><span data-count="2">0</span>×</div>
+            <div class="stat__label">Engineering efficiency</div>
+          </div>
+          <div class="stat" data-reveal data-reveal-delay="160">
+            <div class="stat__value">24/7</div>
+            <div class="stat__label">Real-time monitoring</div>
+          </div>
+          <div class="stat" data-reveal data-reveal-delay="240">
+            <div class="stat__value"><span data-count="500">0</span>+</div>
+            <div class="stat__label">Teams optimizing daily</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section section--testimonials">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="kicker">What teams say</span>
+          <h2 class="h-section">Loved by the people who own the bill</h2>
+        </header>
+        <div class="carousel" data-reveal id="carousel">
+          <div class="carousel__track" id="carouselTrack">
+            <article class="quote">
+              <svg class="quote__mark" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 7h4v10H3v-6c0-2.2 1.8-4 4-4Zm10 0h4v10h-8v-6c0-2.2 1.8-4 4-4Z" fill="currentColor" />
+              </svg>
+              <p>"CloudSense surfaced $48k of monthly waste in our first week. It paid for itself before our procurement
+                team even processed the invoice."</p>
+              <footer>
+                <div class="avatar">PA</div>
+                <div><strong>Priya Anand</strong><span>DevOps Lead · Vertix Health</span></div>
+              </footer>
+            </article>
+            <article class="quote">
+              <svg class="quote__mark" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 7h4v10H3v-6c0-2.2 1.8-4 4-4Zm10 0h4v10h-8v-6c0-2.2 1.8-4 4-4Z" fill="currentColor" />
+              </svg>
+              <p>"We replaced three internal dashboards and a quarterly cost review with CloudSense. Forecast accuracy
+                went
+                from 'gut feel' to 96%."</p>
+              <footer>
+                <div class="avatar">MR</div>
+                <div><strong>Marcus Reed</strong><span>Cloud Engineer · Octane Logistics</span></div>
+              </footer>
+            </article>
+            <article class="quote">
+              <svg class="quote__mark" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 7h4v10H3v-6c0-2.2 1.8-4 4-4Zm10 0h4v10h-8v-6c0-2.2 1.8-4 4-4Z" fill="currentColor" />
+              </svg>
+              <p>"The AI recommendations come with reasoning, not just numbers. My engineers actually trust them — and
+                that's the hardest part."</p>
+              <footer>
+                <div class="avatar">SC</div>
+                <div><strong>Sara Chen</strong><span>IT Director · Helix Fintech</span></div>
+              </footer>
+            </article>
+          </div>
+          <div class="carousel__controls">
+            <button class="carousel__btn" id="prevSlide" aria-label="Previous">‹</button>
+            <div class="carousel__dots" id="carouselDots"></div>
+            <button class="carousel__btn" id="nextSlide" aria-label="Next">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section section--pricing" id="pricing">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="kicker">Pricing</span>
+          <h2 class="h-section">Simple plans. Massive ROI.</h2>
+          <div class="billing-toggle" data-reveal>
+            <span class="is-active" data-billing="monthly">Monthly</span>
+            <button class="switch" id="billingSwitch" aria-label="Toggle billing">
+              <span class="switch__thumb"></span>
+            </button>
+            <span data-billing="annual">Annual <em>save 20%</em></span>
+          </div>
+        </header>
+        <div class="pricing-grid">
+          <article class="plan" data-reveal>
+            <h3>Free</h3>
+            <p class="plan__tag">For solo engineers exploring waste</p>
+            <div class="plan__price"><span class="amount">₹0</span><span class="per">/forever</span></div>
+            <ul>
+              <li>1 cloud account</li>
+              <li>Basic insights</li>
+              <li>7-day history</li>
+              <li>Community support</li>
+            </ul>
+            <a href="#cta" class="btn btn--ghost btn--block">Start free</a>
+          </article>
+          <article class="plan plan--featured" data-reveal data-reveal-delay="80">
+            <span class="plan__badge">Most popular</span>
+            <h3>Pro</h3>
+            <p class="plan__tag">For growing engineering teams</p>
+            <div class="plan__price"><span class="amount" data-monthly="₹5,000" data-annual="₹4,000">₹5,000</span><span
+                class="per">/month</span></div>
+            <ul>
+              <li>Unlimited cloud accounts</li>
+              <li>AI insights engine</li>
+              <li>Real-time alerts (Slack, Teams)</li>
+              <li>12-month history & forecasting</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#cta" class="btn btn--primary btn--block ripple">Book Demo</a>
+          </article>
+          <article class="plan" data-reveal data-reveal-delay="160">
+            <h3>Enterprise</h3>
+            <p class="plan__tag">For platform & FinOps orgs</p>
+            <div class="plan__price"><span class="amount">Custom</span></div>
+            <ul>
+              <li>SSO & SCIM</li>
+              <li>Dedicated CSM</li>
+              <li>Custom recommendations</li>
+              <li>SOC 2 & on-prem options</li>
+              <li>99.99% SLA</li>
+            </ul>
+            <a href="#cta" class="btn btn--ghost btn--block">Talk to sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="section section--cta" id="cta">
+      <div class="container">
+        <div class="cta-card" data-reveal>
+          <div class="cta-card__bg" aria-hidden="true">
+            <div class="orb orb--c1"></div>
+            <div class="orb orb--c2"></div>
+          </div>
+          <div class="cta-card__inner">
+            <span class="kicker kicker--light">Get started</span>
+            <h2 class="h-section">Start optimizing your cloud today</h2>
+            <p>Connect your first account in under 10 minutes. See savings on day one.</p>
+            <form class="cta-form"
+              onsubmit="event.preventDefault(); this.querySelector('button').textContent='✓ Request received'; this.querySelector('button').disabled = true;">
+              <input type="email" placeholder="you@company.com" required aria-label="Work email" />
+              <button class="btn btn--primary btn--lg ripple" type="submit">Book Demo</button>
+            </form>
+            <small>No credit card required · SOC 2 Type II · GDPR ready</small>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#top" class="brand">
+          <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+            <use href="#" />
+            <path d="M11 26a7 7 0 1 1 1.6-13.8A9 9 0 0 1 30 16a6 6 0 0 1-1 11.9H11Z" fill="url(#lg)" />
+          </svg>
+          <span class="brand__name">CloudSense</span>
+        </a>
+        <p>The AI control plane for cloud cost.</p>
+        <div class="socials">
+          <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24">
+              <path
+                d="M22 5.8a8.5 8.5 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.4 8.4 0 0 1-2.6 1 4.2 4.2 0 0 0-7.2 3.8A11.9 11.9 0 0 1 3 4.7a4.2 4.2 0 0 0 1.3 5.6 4.2 4.2 0 0 1-1.9-.5v.1a4.2 4.2 0 0 0 3.4 4.1 4.2 4.2 0 0 1-1.9.1 4.2 4.2 0 0 0 4 2.9A8.4 8.4 0 0 1 2 18.6 11.9 11.9 0 0 0 8.5 20.5c7.7 0 12-6.4 12-12v-.5A8.5 8.5 0 0 0 22 5.8Z"
+                fill="currentColor" />
+            </svg></a>
+          <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24">
+              <path
+                d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"
+                fill="currentColor" />
+            </svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24">
+              <path
+                d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4V9Z"
+                fill="currentColor" />
+            </svg></a>
+        </div>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h5>Product</h5><a href="#features">Features</a><a href="#solution">Platform</a><a
+            href="#pricing">Pricing</a><a href="#cta">Book demo</a>
+        </div>
+        <div>
+          <h5>Company</h5><a href="#">About</a><a href="#">Customers</a><a href="#">Careers</a><a href="#">Contact</a>
+        </div>
+        <div>
+          <h5>Resources</h5><a href="#">Docs</a><a href="#">Blog</a><a href="#">FinOps guide</a><a
+            href="#">Changelog</a>
+        </div>
+        <div>
+          <h5>Legal</h5><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Security</a><a href="#">DPA</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© 2026 CloudSense Systems Inc. All rights reserved.</span>
+        <span>Made for engineers who own the bill.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
